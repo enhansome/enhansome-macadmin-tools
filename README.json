@@ -310,7 +310,7 @@
                 "open_issues": 3,
                 "owner": "chilcote",
                 "repo": "vfuse",
-                "stars": 396,
+                "stars": 395,
                 "topics": [
                   "macadmin",
                   "python",
@@ -376,7 +376,7 @@
                 "open_issues": 66,
                 "owner": "autopkg",
                 "repo": "autopkg",
-                "stars": 1488,
+                "stars": 1489,
                 "topics": [
                   "apple",
                   "automation",
@@ -648,7 +648,7 @@
                 "open_issues": 6,
                 "owner": "ygini",
                 "repo": "Hello-IT",
-                "stars": 293,
+                "stars": 292,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:57:11.657Z"
@@ -834,10 +834,10 @@
                 "language": "YAML",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-25T15:13:22Z",
-                "open_issues": 30,
+                "open_issues": 31,
                 "owner": "usnistgov",
                 "repo": "macos_security",
-                "stars": 2542,
+                "stars": 2543,
                 "topics": [
                   "apple",
                   "bash",
@@ -1103,7 +1103,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:40:44.055Z",
+    "last_updated": "2026-11-29T18:01:03.884Z",
     "original_repository_info": {
       "archived": false,
       "description": "🕶 Awesome Mac Admin Tools list",
@@ -1115,7 +1115,7 @@
       "open_issues": 20,
       "owner": "smashism",
       "repo": "awesome-macadmin-tools",
-      "stars": 685,
+      "stars": 686,
       "topics": [
         "awesome",
         "awesome-list",

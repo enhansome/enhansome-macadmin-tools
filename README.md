@@ -2,7 +2,7 @@
 
 > A curated list of handy-dandy tools for Mac Admins.
 
-Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,311 | 🐛 103 | 📅 2026-09-02 list.
+Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,849 | 🐛 103 | 📅 2026-09-02 list.
 
 ## Contents
 
@@ -114,9 +114,9 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,311 |
 
 **Cost:** N/A
 
-**Link:** <https://github.com/chilcote/vfuse> ⭐ 396 | 🐛 3 | 🌐 Python | 📅 2022-04-09
+**Link:** <https://github.com/chilcote/vfuse> ⭐ 395 | 🐛 3 | 🌐 Python | 📅 2022-04-09
 
-[![](images/vfuse.png)](https://github.com/chilcote/vfuse) ⭐ 396 | 🐛 3 | 🌐 Python | 📅 2022-04-09
+[![](images/vfuse.png)](https://github.com/chilcote/vfuse) ⭐ 395 | 🐛 3 | 🌐 Python | 📅 2022-04-09
 
 ### swiftDialog
 
@@ -146,9 +146,9 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,311 |
 
 **Cost:** N/A
 
-**Link:** <https://github.com/autopkg/autopkg> ⭐ 1,488 | 🐛 66 | 🌐 Python | 📅 2026-11-16
+**Link:** <https://github.com/autopkg/autopkg> ⭐ 1,489 | 🐛 66 | 🌐 Python | 📅 2026-11-16
 
-[![](images/autopkg.png)](https://github.com/autopkg/autopkg) ⭐ 1,488 | 🐛 66 | 🌐 Python | 📅 2026-11-16
+[![](images/autopkg.png)](https://github.com/autopkg/autopkg) ⭐ 1,489 | 🐛 66 | 🌐 Python | 📅 2026-11-16
 
 ### AutoPkgr
 
@@ -268,9 +268,9 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,311 |
 
 **Cost:** N/A
 
-**Link:** <https://github.com/ygini/Hello-IT> ⭐ 293 | 🐛 6 | 🌐 Objective-C | 📅 2023-04-12
+**Link:** <https://github.com/ygini/Hello-IT> ⭐ 292 | 🐛 6 | 🌐 Objective-C | 📅 2023-04-12
 
-[![](images/hello-it.png)](https://github.com/ygini/Hello-IT) ⭐ 293 | 🐛 6 | 🌐 Objective-C | 📅 2023-04-12
+[![](images/hello-it.png)](https://github.com/ygini/Hello-IT) ⭐ 292 | 🐛 6 | 🌐 Objective-C | 📅 2023-04-12
 
 ### MacDNA
 
@@ -530,7 +530,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,311 |
 
 ### Jamf Compliance Editor
 
-> Jamf Compliance Editor is a tool that provides macOS system administrators with an easy way to establish and manage compliance baselines on their fleet of macOS devices. This tool is built on the foundations of the [macOS Security Compliance Project](https://github.com/usnistgov/macos_security) ⭐ 2,542 | 🐛 30 | 🌐 YAML | 📅 2026-11-25, hosted by the United States government agency, NIST, in their Github repo.
+> Jamf Compliance Editor is a tool that provides macOS system administrators with an easy way to establish and manage compliance baselines on their fleet of macOS devices. This tool is built on the foundations of the [macOS Security Compliance Project](https://github.com/usnistgov/macos_security) ⭐ 2,543 | 🐛 31 | 🌐 YAML | 📅 2026-11-25, hosted by the United States government agency, NIST, in their Github repo.
 
 **Cost:** N/A
 
@@ -554,9 +554,9 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,311 |
 
 **Cost:** N/A
 
-**Link:** <https://github.com/usnistgov/macos_security> ⭐ 2,542 | 🐛 30 | 🌐 YAML | 📅 2026-11-25
+**Link:** <https://github.com/usnistgov/macos_security> ⭐ 2,543 | 🐛 31 | 🌐 YAML | 📅 2026-11-25
 
-[![](images/mscp.png)](https://github.com/usnistgov/macos_security) ⭐ 2,542 | 🐛 30 | 🌐 YAML | 📅 2026-11-25
+[![](images/mscp.png)](https://github.com/usnistgov/macos_security) ⭐ 2,543 | 🐛 31 | 🌐 YAML | 📅 2026-11-25
 
 ### The MUT
 
@@ -626,7 +626,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,311 |
 
 **Link:** <https://rectangleapp.com/>
 
-[![](https://user-images.githubusercontent.com/13651296/101402672-57ab5300-38d4-11eb-9e8c-6a3147d26711.png)](https://github.com/rxhanson/Rectangle) ⭐ 30,356 | 🐛 27 | 🌐 Swift | 📅 2026-11-20
+[![](https://user-images.githubusercontent.com/13651296/101402672-57ab5300-38d4-11eb-9e8c-6a3147d26711.png)](https://github.com/rxhanson/Rectangle) ⭐ 30,364 | 🐛 27 | 🌐 Swift | 📅 2026-11-20
 
 ### Script2Pkg
 
@@ -708,4 +708,4 @@ To the extent possible under law, [Emily Kausalik](https://twitter.com/emilyooo)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
