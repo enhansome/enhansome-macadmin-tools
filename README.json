@@ -113,7 +113,7 @@
                 "open_issues": 77,
                 "owner": "ninxsoft",
                 "repo": "Mist",
-                "stars": 5447,
+                "stars": 5449,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:57:11.657Z"
@@ -230,7 +230,7 @@
                 "open_issues": 21,
                 "owner": "Macjutsu",
                 "repo": "super",
-                "stars": 910,
+                "stars": 911,
                 "topics": [
                   "apple",
                   "compliance",
@@ -376,7 +376,7 @@
                 "open_issues": 65,
                 "owner": "autopkg",
                 "repo": "autopkg",
-                "stars": 1490,
+                "stars": 1492,
                 "topics": [
                   "apple",
                   "automation",
@@ -553,7 +553,7 @@
                 "open_issues": 76,
                 "owner": "ProfileCreator",
                 "repo": "ProfileCreator",
-                "stars": 1521,
+                "stars": 1522,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:57:11.657Z"
@@ -837,7 +837,7 @@
                 "open_issues": 32,
                 "owner": "usnistgov",
                 "repo": "macos_security",
-                "stars": 2544,
+                "stars": 2547,
                 "topics": [
                   "apple",
                   "bash",
@@ -1060,7 +1060,7 @@
                 "open_issues": 21,
                 "owner": "sheagcraig",
                 "repo": "yo",
-                "stars": 399,
+                "stars": 398,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:57:11.657Z"
@@ -1088,7 +1088,7 @@
                 "open_issues": 76,
                 "owner": "ProfileCreator",
                 "repo": "ProfileCreator",
-                "stars": 1521,
+                "stars": 1522,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:57:11.657Z"
@@ -1103,7 +1103,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T22:45:16.009Z",
+    "last_updated": "2026-12-02T07:05:25.718Z",
     "original_repository_info": {
       "archived": false,
       "description": "🕶 Awesome Mac Admin Tools list",
@@ -1115,7 +1115,7 @@
       "open_issues": 20,
       "owner": "smashism",
       "repo": "awesome-macadmin-tools",
-      "stars": 686,
+      "stars": 687,
       "topics": [
         "awesome",
         "awesome-list",
